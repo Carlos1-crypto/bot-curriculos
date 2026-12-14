@@ -1,0 +1,1 @@
+# Um link de vaga por linha. Linhas com # são ignoradas. Depois rode: bash curriculo.sh lote vagas.txt

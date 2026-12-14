@@ -1,0 +1,26 @@
+.env
+.venv/
+saida/
+candidaturas.csv
+perfil.md
+__pycache__/
+
+# --- adicionado pelo publicador: nunca sobe ---
+.env.*
+!.env.example
+*.env
+venv/
+env/
+*.pyc
+node_modules/
+.avisos/
+*.log
+.DS_Store
+*.sqlite
+*.sqlite3
+*.db
+instance/
+credentials*.json
+token*.json
+*.pem
+*.key
